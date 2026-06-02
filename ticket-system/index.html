@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechTickets — Sistema de Gestión</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- NAVBAR -->
+  <nav class="navbar hidden" id="main-navbar">
+    <div class="navbar-brand">
+      ⬡ TechTickets
+      <span>Sistema de Soporte</span>
+    </div>
+    <div class="navbar-right" id="navbar-user"></div>
+  </nav>
+
+  <div class="main-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar hidden" id="sidebar">
+      <ul class="sidebar-nav" id="sidebar-nav"></ul>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="content" id="page-content"></main>
+
+  </div>
+
+</div>
+
+<!-- INACTIVITY WARNING -->
+<div class="inactivity-warning" id="inactivity-warning">
+  ⚠️ Tu sesión se cerrará en 1 minuto por inactividad.
+</div>
+
+<!-- axios CDN -->
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+<!-- Utils -->
+<script src="js/utils/helpers.js"></script>
+
+<!-- Services -->
+<script src="js/services/session.js"></script>
+<script src="js/services/api.js"></script>
+
+<!-- Middleware -->
+<script src="js/middleware/router.js"></script>
+
+<!-- Modules -->
+<script src="js/modules/appShell.js"></script>
+<script src="js/modules/auth.js"></script>
+<script src="js/modules/dashboard.js"></script>
+<script src="js/modules/tickets.js"></script>
+<script src="js/modules/usuarios.js"></script>
+<script src="js/modules/tecnicos.js"></script>
+
+<!-- App Bootstrap -->
+<script>
+  // Start activity tracking
+  Session.startActivityListeners();
+  Session.initFromStorage();
+
+  // Initial render
+  if (Session.isLoggedIn()) {
+    AppShell.render();
+    Router.navigate('dashboard');
+  } else {
+    Router.navigate('login');
+  }
+</script>
+
+</body>
+</html>

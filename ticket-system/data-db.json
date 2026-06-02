@@ -1,0 +1,32 @@
+{
+  "tickets": [
+    {
+      "id": 1,
+      "nombre": "Error en servidor de producción",
+      "tipo": "incidente",
+      "descripcion": "El servidor principal presenta caídas intermitentes cada 2 horas aproximadamente.",
+      "tecnicoAsignadoId": 2,
+      "tecnicoAsignadoNombre": "Carlos Técnico",
+      "clienteId": 2,
+      "clienteNombre": "Carlos Técnico",
+      "estado": "en_proceso",
+      "fechaCreacion": "2025-06-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nombre": "Solicitud de nuevo acceso VPN",
+      "tipo": "requerimiento",
+      "descripcion": "Necesito acceso VPN para trabajar de forma remota.",
+      "tecnicoAsignadoId": 3,
+      "tecnicoAsignadoNombre": "Laura Técnico",
+      "clienteId": 3,
+      "clienteNombre": "Laura Técnico",
+      "estado": "asignado",
+      "fechaCreacion": "2025-06-01T10:30:00.000Z"
+    }
+  ],
+  "tecnicos": [
+    { "id": 2, "nombre": "Carlos Técnico", "email": "carlos@soporte.com" },
+    { "id": 3, "nombre": "Laura Técnico", "email": "laura@soporte.com" }
+  ]
+}

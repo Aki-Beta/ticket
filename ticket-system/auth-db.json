@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin Principal",
+      "email": "admin@soporte.com",
+      "password": "admin123",
+      "roleId": 1,
+      "username": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Carlos Técnico",
+      "email": "carlos@soporte.com",
+      "password": "tecnico123",
+      "roleId": 2,
+      "username": "carlos"
+    },
+    {
+      "id": 3,
+      "name": "Laura Técnico",
+      "email": "laura@soporte.com",
+      "password": "tecnico123",
+      "roleId": 2,
+      "username": "laura"
+    }
+  ],
+  "roles": [
+    { "id": 1, "name": "admin", "label": "Administrador" },
+    { "id": 2, "name": "tecnico", "label": "Técnico" },
+    { "id": 3, "name": "cliente", "label": "Cliente" }
+  ]
+}
